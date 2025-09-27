@@ -1,0 +1,525 @@
+Compose can now delegate builds to bake for better performance.
+ To do so, set COMPOSE_BAKE=true.
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [matchmaker internal] load build definition from Dockerfile
+#1 transferring dockerfile: 236B done
+#1 DONE 0.0s
+
+#2 [game_server internal] load build definition from Dockerfile
+#2 transferring dockerfile: 241B done
+#2 DONE 0.0s
+
+#3 [matchmaker internal] load metadata for docker.io/library/gcc:latest
+#3 DONE 0.5s
+
+#4 [game_server internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [matchmaker internal] load .dockerignore
+#5 transferring context: 2B done
+#5 DONE 0.0s
+
+#6 [matchmaker 1/2] FROM docker.io/library/gcc:latest@sha256:16aea78a24ad0c562e63fe3060d3ce85f96101ecd1db09b67b1ccd9bff7dfe4d
+#6 DONE 0.0s
+
+#7 [matchmaker 2/2] WORKDIR /app
+#7 CACHED
+
+#8 [matchmaker] exporting to image
+#8 exporting layers done
+#8 writing image sha256:84f7d1b54ff9576da18262f6ae4d07ac5f1cf4746ac9393f55e7a8dff191ff31 done
+#8 naming to docker.io/library/multiplayer-matchmaker done
+#8 DONE 0.0s
+
+#9 [game_server] exporting to image
+#9 exporting layers done
+#9 writing image sha256:8710c461c815dee0589464cee94c38b104c2ac955d37e70449df5b88a2ecc873 done
+#9 naming to docker.io/library/multiplayer-game_server done
+#9 DONE 0.0s
+
+#10 [matchmaker] resolving provenance for metadata file
+#10 DONE 0.0s
+
+#11 [game_server] resolving provenance for metadata file
+#11 DONE 0.0s
+
+#12 [player4 internal] load build definition from Dockerfile
+#12 transferring dockerfile: 214B done
+#12 DONE 0.0s
+
+#3 [player4 internal] load metadata for docker.io/library/gcc:latest
+#3 DONE 0.8s
+
+#13 [player4 internal] load .dockerignore
+#13 transferring context: 2B done
+#13 DONE 0.0s
+
+#6 [player4 1/2] FROM docker.io/library/gcc:latest@sha256:16aea78a24ad0c562e63fe3060d3ce85f96101ecd1db09b67b1ccd9bff7dfe4d
+#6 DONE 0.0s
+
+#7 [player4 2/2] WORKDIR /app
+#7 CACHED
+
+#14 [player4] exporting to image
+#14 exporting layers done
+#14 writing image sha256:5cbe4a597e1aecfc94e2aa97967e26788b2c88108b5a08b234812ef4a870705e done
+#14 naming to docker.io/library/multiplayer-player4 done
+#14 DONE 0.0s
+
+#15 [player4] resolving provenance for metadata file
+#15 DONE 0.0s
+
+#16 [player3 internal] load build definition from Dockerfile
+#16 transferring dockerfile: 214B done
+#16 DONE 0.0s
+
+#3 [player3 internal] load metadata for docker.io/library/gcc:latest
+#3 DONE 1.0s
+
+#17 [player3 internal] load .dockerignore
+#17 transferring context: 2B done
+#17 DONE 0.0s
+
+#6 [player3 1/2] FROM docker.io/library/gcc:latest@sha256:16aea78a24ad0c562e63fe3060d3ce85f96101ecd1db09b67b1ccd9bff7dfe4d
+#6 DONE 0.0s
+
+#7 [player3 2/2] WORKDIR /app
+#7 CACHED
+
+#18 [player3] exporting to image
+#18 exporting layers done
+#18 writing image sha256:f3629e2c102145f3ba9a5bbdebeec0b73c47b2349e82d466515701ff4ad5703f done
+#18 naming to docker.io/library/multiplayer-player3 done
+#18 DONE 0.0s
+
+#19 [player3] resolving provenance for metadata file
+#19 DONE 0.0s
+
+#20 [player2 internal] load build definition from Dockerfile
+#20 transferring dockerfile: 214B done
+#20 DONE 0.0s
+
+#3 [player2 internal] load metadata for docker.io/library/gcc:latest
+#3 DONE 1.2s
+
+#21 [player2 internal] load .dockerignore
+#21 transferring context: 2B done
+#21 DONE 0.0s
+
+#6 [player2 1/2] FROM docker.io/library/gcc:latest@sha256:16aea78a24ad0c562e63fe3060d3ce85f96101ecd1db09b67b1ccd9bff7dfe4d
+#6 DONE 0.0s
+
+#7 [player2 2/2] WORKDIR /app
+#7 CACHED
+
+#22 [player2] exporting to image
+#22 exporting layers done
+#22 writing image sha256:e14a899fc542b31835d64b5b8bbd4345a4c5d6802e6cef666159490233398cdb done
+#22 naming to docker.io/library/multiplayer-player2 done
+#22 DONE 0.0s
+
+#23 [player2] resolving provenance for metadata file
+#23 DONE 0.0s
+
+#24 [player1 internal] load build definition from Dockerfile
+#24 transferring dockerfile: 214B done
+#24 DONE 0.0s
+
+#3 [player1 internal] load metadata for docker.io/library/gcc:latest
+#3 DONE 1.4s
+
+#25 [player1 internal] load .dockerignore
+#25 transferring context: 2B done
+#25 DONE 0.0s
+
+#6 [player1 1/2] FROM docker.io/library/gcc:latest@sha256:16aea78a24ad0c562e63fe3060d3ce85f96101ecd1db09b67b1ccd9bff7dfe4d
+#6 DONE 0.0s
+
+#7 [player1 2/2] WORKDIR /app
+#7 CACHED
+
+#26 [player1] exporting to image
+#26 exporting layers done
+#26 writing image sha256:4bf9b36830bf0ff9517b49e9a377a564261738fd950f7879a0c00fb701eaac33 done
+#26 naming to docker.io/library/multiplayer-player1 done
+#26 DONE 0.0s
+
+#27 [player1] resolving provenance for metadata file
+#27 DONE 0.0s
+Attaching to game_server-1, matchmaker-1, player1-1, player2-1, player3-1, player4-1
+player4-1      | Player name: Player4
+matchmaker-1   | Matchmaker listening on port 5000
+[Kplayer4-1 exited with code 0
+player3-1      | Player name: Player3
+matchmaker-1   | New player connected: 4
+game_server-1  | Game server listening on port 6000
+game_server-1  |  damaged  by 29 (heavy attack)
+game_server-1  |  health is 71
+game_server-1  |  damaged  by 18 
+game_server-1  |  health is 82
+player2-1      | Player name: Player2
+matchmaker-1   | New player connected: 5
+game_server-1  |  damaged  by 15 
+game_server-1  |  health is 56
+game_server-1  |  damaged  by 16 
+game_server-1  |  health is 66
+game_server-1  |  damaged  by 29 (heavy attack)
+game_server-1  |  health is 71
+game_server-1  |  damaged  by 18 
+game_server-1  |  health is 38
+game_server-1  |  damaged  by 15 
+game_server-1  |  health is 85
+player1-1      | Player name: Player1
+matchmaker-1   | New player connected: 6
+game_server-1  |  damaged  by 16 
+game_server-1  |  health is 50
+game_server-1  |  damaged  by 10 
+game_server-1  |  health is 61
+game_server-1  |  damaged  by 15 
+game_server-1  |  health is 23
+game_server-1  |  damaged  by 12 
+game_server-1  |  health is 73
+game_server-1  |  damaged  by 29 (heavy attack)
+game_server-1  |  health is 71
+game_server-1  |  damaged  by 18 
+game_server-1  |  health is 32
+game_server-1  |  damaged  by 15 
+game_server-1  |  health is 46
+game_server-1  |  damaged  by 16 
+game_server-1  |  health is 84
+game_server-1  |  damaged  by 10 
+game_server-1  |  health is 13
+game_server-1  |  damaged  by 15 
+game_server-1  |  health is 58
+game_server-1  |  damaged  by 12 
+game_server-1  |  health is 59
+game_server-1  |  damaged  by 21 (heavy attack)
+game_server-1  |  health is 11
+game_server-1  |  damaged  by 7 
+game_server-1  |  health is 39
+game_server-1  |  damaged  by 9 
+game_server-1  |  health is 75
+game_server-1  | ÿÿ damaged ÿÿ by 29 (heavy attack)
+game_server-1  | ÿÿ health is 71
+game_server-1  |  damaged  by 18 
+game_server-1  |  health is 0
+game_server-1  |  damaged  by 15 
+game_server-1  |  health is 43
+game_server-1  |  damaged  by 16 
+game_server-1  |  health is 43
+game_server-1  | ÿÿ damaged ÿÿ by 10 
+game_server-1  | ÿÿ health is 90
+game_server-1  |  damaged  by 15 
+game_server-1  |  health is 24
+game_server-1  |  damaged  by 12 
+game_server-1  |  health is 63
+game_server-1  | ÿÿ damaged ÿÿ by 21 (heavy attack)
+game_server-1  | ÿÿ health is 50
+game_server-1  |  damaged  by 7 
+game_server-1  |  health is 36
+game_server-1  |  damaged  by 9 
+game_server-1  |  health is 34
+game_server-1  | ÿÿ damaged ÿÿ by 28 (heavy attack)
+game_server-1  | ÿÿ health is 62
+game_server-1  |  damaged  by 29 (heavy attack)
+game_server-1  |  health is 71
+game_server-1  |  damaged  by 18 
+game_server-1  |  health is 6
+game_server-1  | You are hurt by  damaged  by 15 
+game_server-1  |  health is 48
+game_server-1  | ÿÿ damaged ÿÿ by 16 
+game_server-1  | ÿÿ health is 34
+game_server-1  |  damaged  by 10 
+game_server-1  |  health is 90
+game_server-1  |  damaged  by 15 
+game_server-1  |  health is 21
+game_server-1  | You damaged  damaged  by 12 
+game_server-1  |  health is 22
+game_server-1  | ÿÿ damaged ÿÿ by 21 (heavy attack)
+game_server-1  | ÿÿ health is 41
+game_server-1  |  damaged  by 7 
+game_server-1  |  health is 64
+game_server-1  |  damaged  by 9 
+game_server-1  |  health is 0
+game_server-1  | You are hurt by  damaged  by 28 (heavy attack)
+game_server-1  |  health is 20
+game_server-1  | ÿÿ damaged ÿÿ by 20 
+game_server-1  | ÿÿ health is 14
+game_server-1  |  damaged  by 24 (heavy attack)
+game_server-1  |  health is 66
+game_server-1  |  damaged  by 29 (heavy attack)
+game_server-1  |  health is 71
+game_server-1  |  damaged  by 18 
+game_server-1  |  health is 82
+game_server-1  |  damaged  by 15 
+game_server-1  |  health is 7
+game_server-1  | ÿÿ damaged ÿÿ by 16 
+game_server-1  | ÿÿ health is 25
+game_server-1  |  damaged  by 10 
+game_server-1  |  health is 54
+game_server-1  |  damaged  by 15 
+game_server-1  |  health is 67
+game_server-1  |  damaged  by 12 
+game_server-1  |  health is 59
+game_server-1  |  damaged  by 21 (heavy attack)
+game_server-1  |  health is 0
+game_server-1  | ÿÿ damaged ÿÿ by 7 
+game_server-1  | ÿÿ health is 7
+game_server-1  |  damaged  by 9 
+game_server-1  |  health is 57
+game_server-1  |  damaged  by 28 (heavy attack)
+game_server-1  |  health is 31
+game_server-1  |  damaged  by 20 
+game_server-1  |  health is 47
+game_server-1  | ÿÿ damaged ÿÿ by 24 (heavy attack)
+game_server-1  | ÿÿ health is 1
+game_server-1  |  damaged  by 14 
+game_server-1  |  health is 40
+game_server-1  |  damaged  by 26 (heavy attack)
+game_server-1  |  health is 21
+game_server-1  |  damaged  by 29 (heavy attack)
+game_server-1  |  health is 71
+game_server-1  |  damaged  by 18 
+game_server-1  |  health is 13
+game_server-1  | ÿÿ damaged ÿÿ by 15 
+game_server-1  | ÿÿ health is 0
+game_server-1  |  damaged  by 16 
+game_server-1  |  health is 41
+game_server-1  |  damaged  by 10 
+game_server-1  |  health is 3
+game_server-1  |  damaged  by 15 
+game_server-1  |  health is 85
+game_server-1  |  damaged  by 12 
+game_server-1  |  health is 9
+game_server-1  |  damaged  by 21 (heavy attack)
+game_server-1  |  health is 19
+game_server-1  |  damaged  by 7 
+game_server-1  |  health is 2
+game_server-1  |  damaged  by 9 
+game_server-1  |  health is 62
+game_server-1  |  damaged  by 28 (heavy attack)
+game_server-1  |  health is 0
+game_server-1  |  damaged  by 20 
+game_server-1  |  health is 21
+game_server-1  |  damaged  by 24 (heavy attack)
+game_server-1  |  health is 61
+game_server-1  | ÿÿ damaged ÿÿ by 29 (heavy attack)
+game_server-1  | ÿÿ health is 71
+game_server-1  |  damaged  by 18 
+game_server-1  |  health is 1
+game_server-1  |  damaged  by 15 
+game_server-1  |  health is 47
+game_server-1  | ÿÿ damaged ÿÿ by 16 
+game_server-1  | ÿÿ health is 84
+game_server-1  |  damaged  by 10 
+game_server-1  |  health is 11
+game_server-1  |  damaged  by 15 
+game_server-1  |  health is 46
+game_server-1  | ÿÿ damaged ÿÿ by 12 
+game_server-1  | ÿÿ health is 59
+game_server-1  |  damaged  by 21 (heavy attack)
+game_server-1  |  health is 0
+game_server-1  |  damaged  by 7 
+game_server-1  |  health is 40
+game_server-1  | ÿÿ damaged ÿÿ by 9 
+game_server-1  | ÿÿ health is 75
+game_server-1  |  damaged  by 29 (heavy attack)
+game_server-1  |  health is 71
+game_server-1  |  damaged  by 18 
+game_server-1  |  health is 82
+game_server-1  | You are hurt by  damaged  by 15 
+game_server-1  |  health is 31
+game_server-1  | ÿÿ damaged ÿÿ by 16 
+game_server-1  | ÿÿ health is 43
+game_server-1  |  damaged  by 10 
+game_server-1  |  health is 72
+game_server-1  |  damaged  by 15 
+game_server-1  |  health is 56
+game_server-1  | You damaged  damaged  by 12 
+game_server-1  |  health is 28
+game_server-1  | ÿÿ damaged ÿÿ by 21 (heavy attack)
+game_server-1  | ÿÿ health is 54
+game_server-1  |  damaged  by 7 
+game_server-1  |  health is 49
+game_server-1  |  damaged  by 9 
+game_server-1  |  health is 63
+game_server-1  | You are hurt by  damaged  by 28 (heavy attack)
+game_server-1  |  health is 3
+game_server-1  | ÿÿ damaged ÿÿ by 20 
+game_server-1  | ÿÿ health is 23
+game_server-1  |  damaged  by 24 (heavy attack)
+game_server-1  |  health is 39
+game_server-1  |  damaged  by 29 (heavy attack)
+game_server-1  |  health is 71
+game_server-1  |  damaged  by 18 
+game_server-1  |  health is 31
+game_server-1  |  damaged  by 15 
+game_server-1  |  health is 13
+game_server-1  | ÿÿ damaged ÿÿ by 16 
+game_server-1  | ÿÿ health is 38
+game_server-1  |  damaged  by 10 
+game_server-1  |  health is 21
+game_server-1  |  damaged  by 15 
+game_server-1  |  health is 85
+game_server-1  |  damaged  by 12 
+game_server-1  |  health is 27
+game_server-1  |  damaged  by 21 (heavy attack)
+game_server-1  |  health is 0
+game_server-1  | ÿÿ damaged ÿÿ by 7 
+game_server-1  | ÿÿ health is 16
+game_server-1  |  damaged  by 9 
+game_server-1  |  health is 18
+game_server-1  |  damaged  by 28 (heavy attack)
+game_server-1  |  health is 43
+game_server-1  |  damaged  by 20 
+game_server-1  |  health is 1
+game_server-1  | ÿÿ damaged ÿÿ by 24 (heavy attack)
+game_server-1  | ÿÿ health is 14
+game_server-1  |  damaged  by 14 
+game_server-1  |  health is 0
+game_server-1  |  damaged  by 26 (heavy attack)
+game_server-1  |  health is 59
+game_server-1  |  damaged  by 29 (heavy attack)
+game_server-1  |  health is 71
+game_server-1  | ÿÿ damaged ÿÿ by 18 
+game_server-1  | ÿÿ health is 0
+game_server-1  |  damaged  by 15 
+game_server-1  |  health is 28
+game_server-1  |  damaged  by 16 
+game_server-1  |  health is 84
+game_server-1  |  damaged  by 10 
+game_server-1  |  health is 49
+game_server-1  |  damaged  by 15 
+game_server-1  |  health is 56
+game_server-1  |  damaged  by 12 
+game_server-1  |  health is 16
+game_server-1  |  damaged  by 21 (heavy attack)
+game_server-1  |  health is 63
+game_server-1  | ÿÿ damaged ÿÿ by 29 (heavy attack)
+game_server-1  | ÿÿ health is 71
+game_server-1  |  damaged  by 18 
+game_server-1  |  health is 31
+game_server-1  |  damaged  by 15 
+game_server-1  |  health is 41
+game_server-1  | ÿÿ damaged ÿÿ by 16 
+game_server-1  | ÿÿ health is 84
+game_server-1  |  damaged  by 10 
+game_server-1  |  health is 6
+game_server-1  |  damaged  by 15 
+game_server-1  |  health is 48
+game_server-1  | ÿÿ damaged ÿÿ by 12 
+game_server-1  | ÿÿ health is 59
+game_server-1  |  damaged  by 21 (heavy attack)
+game_server-1  |  health is 10
+game_server-1  |  damaged  by 7 
+game_server-1  |  health is 34
+game_server-1  | ÿÿ damaged ÿÿ by 9 
+game_server-1  | ÿÿ health is 75
+game_server-1  |  damaged  by 29 (heavy attack)
+game_server-1  |  health is 71
+game_server-1  |  damaged  by 18 
+game_server-1  |  health is 0
+game_server-1  | You are hurt by  damaged  by 15 
+game_server-1  |  health is 33
+game_server-1  | ÿÿ damaged ÿÿ by 16 
+game_server-1  | ÿÿ health is 43
+game_server-1  |  damaged  by 10 
+game_server-1  |  health is 90
+game_server-1  | You damaged  damaged  by 15 
+game_server-1  |  health is 19
+game_server-1  | ÿÿ damaged ÿÿ by 12 
+game_server-1  | ÿÿ health is 63
+game_server-1  |  damaged  by 21 (heavy attack)
+game_server-1  |  health is 50
+game_server-1  | You are hurt by  damaged  by 7 
+game_server-1  |  health is 26
+game_server-1  | ÿÿ damaged ÿÿ by 9 
+game_server-1  | ÿÿ health is 34
+game_server-1  |  damaged  by 28 (heavy attack)
+game_server-1  |  health is 62
+game_server-1  |  damaged  by 29 (heavy attack)
+game_server-1  |  health is 71
+game_server-1  |  damaged  by 18 
+game_server-1  |  health is 1
+game_server-1  | ÿÿ damaged ÿÿ by 15 
+game_server-1  | ÿÿ health is 48
+game_server-1  |  damaged  by 16 
+game_server-1  |  health is 34
+game_server-1  |  damaged  by 10 
+game_server-1  |  health is 90
+game_server-1  |  damaged  by 15 
+game_server-1  |  health is 11
+game_server-1  | ÿÿ damaged ÿÿ by 12 
+game_server-1  | ÿÿ health is 22
+game_server-1  |  damaged  by 21 (heavy attack)
+game_server-1  |  health is 41
+game_server-1  |  damaged  by 7 
+game_server-1  |  health is 64
+game_server-1  |  damaged  by 9 
+game_server-1  |  health is 0
+game_server-1  | ÿÿ damaged ÿÿ by 28 (heavy attack)
+game_server-1  | ÿÿ health is 20
+game_server-1  |  damaged  by 20 
+game_server-1  |  health is 14
+game_server-1  |  damaged  by 24 (heavy attack)
+game_server-1  |  health is 66
+game_server-1  |  damaged  by 29 (heavy attack)
+game_server-1  |  health is 71
+game_server-1  |  damaged  by 18 
+game_server-1  |  health is 82
+game_server-1  | ÿÿ damaged ÿÿ by 15 
+game_server-1  | ÿÿ health is 7
+game_server-1  |  damaged  by 16 
+game_server-1  |  health is 25
+game_server-1  |  damaged  by 10 
+game_server-1  |  health is 54
+game_server-1  |  damaged  by 15 
+game_server-1  |  health is 67
+game_server-1  |  damaged  by 12 
+game_server-1  |  health is 59
+game_server-1  | ÿÿ damaged ÿÿ by 21 (heavy attack)
+game_server-1  | ÿÿ health is 0
+game_server-1  |  damaged  by 7 
+game_server-1  |  health is 7
+game_server-1  |  damaged  by 9 
+game_server-1  |  health is 57
+game_server-1  |  damaged  by 28 (heavy attack)
+game_server-1  |  health is 31
+game_server-1  |  damaged  by 20 
+game_server-1  |  health is 47
+game_server-1  |  damaged  by 24 (heavy attack)
+game_server-1  |  health is 1
+game_server-1  |  damaged  by 14 
+game_server-1  |  health is 40
+game_server-1  |  damaged  by 26 (heavy attack)
+game_server-1  |  health is 21
+game_server-1  | ÿÿ damaged ÿÿ by 29 (heavy attack)
+game_server-1  | ÿÿ health is 71
+game_server-1  |  damaged  by 18 
+game_server-1  |  health is 13
+game_server-1  |  damaged  by 15 
+game_server-1  |  health is 0
+game_server-1  |  damaged  by 16 
+game_server-1  |  health is 41
+game_server-1  |  damaged  by 10 
+game_server-1  |  health is 3
+game_server-1  | ÿÿ damaged ÿÿ by 15 
+game_server-1  | ÿÿ health is 85
+game_server-1  |  damaged  by 12 
+game_server-1  |  health is 9
+game_server-1  |  damaged  by 21 (heavy attack)
+game_server-1  |  health is 19
+game_server-1  |  damaged  by 7 
+game_server-1  |  health is 2
+game_server-1  | ÿÿ damaged ÿÿ by 9 
+game_server-1  | ÿÿ health is 62
+game_server-1  |  damaged  by 28 (heavy attack)
+game_server-1  |  health is 0
+game_server-1  |  damaged  by 20 
+game_server-1  |  health is 21
+game_server-1  | ÿÿ damaged ÿÿ by 24 (heavy attack)
+game_server-1  | ÿÿ health is 61
+game_server-1  |  damaged  by 29 (heavy attack)
+game_server-1  |  health is 71

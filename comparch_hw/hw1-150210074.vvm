@@ -1,0 +1,42 @@
+IN
+STO 98 ;
+BRP 10 ; check A is neg
+LDA 39 ;
+SUB 98 ; make A pos
+STO 98 
+LDA 41 
+ADD 40 ;flag update
+STO 41 ;flag save
+NOP    ;for branch index
+IN
+BRZ 37
+STO 97 
+BRP 20 ; check B
+LDA 39 
+SUB 97 ; B positive
+STO 97 ; save B
+LDA 41 
+SUB 40 ;flag update
+STO 41 ; flag save
+NOP ;for branch index
+NOP
+LDA 97 
+SUB 40 ; count index for loop
+STO 97 
+LDA 99 
+ADD 98 ; result += A
+STO 99 
+LDA 97 ; count index again
+BRZ 31 ; check index == 0
+BR 22  ; back to loop
+LDA 41 ; flag update
+BRZ 36 
+LDA 39 
+SUB 99 ; result abs
+STO 99 ; updated result
+LDA 99 
+OUT
+HLT
+DAT 000 ; 0-A = -A
+DAT 001 ; loop index
+DAT 000 ; sign flag
